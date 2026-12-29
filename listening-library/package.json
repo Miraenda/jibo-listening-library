@@ -1,0 +1,1 @@
+{"config": {"standalone": true}, "jibo": {"display-name": "listening-library", "main": "index.html", "prompt": "Listening Library", "type": "asset-pack"}, "main": "index.js", "name": "@be/listening-library", "version": "1.5.1"}
